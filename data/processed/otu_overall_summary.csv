@@ -1,0 +1,19 @@
+otu_id,taxonomy,sample_type,min_pct,max_pct,avg_pct
+OTU_3,p__Actinobacteria g__Gordonia,cas_bulk_sludge,0.25,0.36,0.3
+OTU_3,p__Actinobacteria g__Gordonia,mbr_bulk_sludge,1.24,2.26,1.73
+OTU_3,p__Actinobacteria g__Gordonia,membrane_biofilm,1.95,5.36,3.57
+OTU_1,p__Chloroflexi g__B45,cas_bulk_sludge,2.11,2.78,2.5
+OTU_1,p__Chloroflexi g__B45,mbr_bulk_sludge,6.24,10.17,8.31
+OTU_1,p__Chloroflexi g__B45,membrane_biofilm,5.19,10.66,7.24
+OTU_23,c__Betaproteobacteria g__Hydrogenophaga,cas_bulk_sludge,0.13,0.2,0.16
+OTU_23,c__Betaproteobacteria g__Hydrogenophaga,mbr_bulk_sludge,0.32,0.4,0.36
+OTU_23,c__Betaproteobacteria g__Hydrogenophaga,membrane_biofilm,0.19,8.27,2.12
+OTU_11,c__Betaproteobacteria g__Limnohabitans,cas_bulk_sludge,0.0,0.01,0.0
+OTU_11,c__Betaproteobacteria g__Limnohabitans,mbr_bulk_sludge,0.0,0.01,0.0
+OTU_11,c__Betaproteobacteria g__Limnohabitans,membrane_biofilm,0.0,13.34,3.7
+OTU_2726,c__Betaproteobacteria g__Malikia,cas_bulk_sludge,0.02,0.08,0.04
+OTU_2726,c__Betaproteobacteria g__Malikia,mbr_bulk_sludge,0.03,0.25,0.07
+OTU_2726,c__Betaproteobacteria g__Malikia,membrane_biofilm,0.04,4.81,1.46
+OTU_24,p__Actinobacteria g__Tetrasphaera,cas_bulk_sludge,2.32,3.56,2.71
+OTU_24,p__Actinobacteria g__Tetrasphaera,mbr_bulk_sludge,0.18,1.17,0.55
+OTU_24,p__Actinobacteria g__Tetrasphaera,membrane_biofilm,0.13,0.54,0.29
